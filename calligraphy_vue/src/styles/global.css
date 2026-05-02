@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'ZCOOL XiaoWei', 'Ma Shan Zheng', serif;
+  background-color: #f5f0e6;
+  color: #3d3d3d;
+}
+
+/* 复古风格滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e8dcc8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b7355;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b5344;
+}
+
+/* 艺术字体标题样式 */
+.art-title {
+  font-family: 'Ma Shan Zheng', cursive;
+  color: #4a3728;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 复古按钮样式 */
+.vintage-btn {
+  background: linear-gradient(135deg, #8b7355 0%, #6b5344 100%);
+  border: none;
+  color: #f5f0e6;
+  font-family: 'ZCOOL XiaoWei', serif;
+  transition: all 0.3s ease;
+}
+
+.vintage-btn:hover {
+  background: linear-gradient(135deg, #6b5344 0%, #4a3728 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 83, 68, 0.4);
+}
+
+/* 复古卡片样式 */
+.vintage-card {
+  background: linear-gradient(135deg, #faf7f2 0%, #f0e9dc 100%);
+  border: 1px solid #d4c4a8;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(139, 115, 85, 0.15);
+}
+
+/* 印章效果 */
+.seal-effect {
+  position: relative;
+}
+
+.seal-effect::after {
+  content: '鉴';
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 40px;
+  height: 40px;
+  background: #c41e3a;
+  color: #fff;
+  font-family: 'Ma Shan Zheng', cursive;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transform: rotate(-15deg);
+  opacity: 0.8;
+}
